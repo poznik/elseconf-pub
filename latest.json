@@ -5,9 +5,9 @@
     "version": "6.10.8"
   },
   "macos": {
-    "sha256": "0ce2916353c98b9b6018b74f610b3d5307239f5122cd897dd3321bebb2e19d66",
-    "size": 34003842,
-    "version": "6.11.14"
+    "sha256": "92bf343b9faef860ed17703b2618d07ead92a7b4705e1e393b253c2ea81b2c11",
+    "size": 34072646,
+    "version": "6.12.11"
   },
   "windows": {
     "sha256": "abe06c1d525ea960b6ba27306660f9814545021467bf428a1db85881befc17e0",
