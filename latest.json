@@ -10,8 +10,8 @@
     "version": "6.12.11"
   },
   "windows": {
-    "sha256": "abe06c1d525ea960b6ba27306660f9814545021467bf428a1db85881befc17e0",
-    "size": 120585885,
-    "version": "6.12.11"
+    "sha256": "22b4cfb59e8b0fcca236d7c5172a617d477d4559d8aeb88329ff6448fbb29d65",
+    "size": 120651317,
+    "version": "6.12.35"
   }
 }
